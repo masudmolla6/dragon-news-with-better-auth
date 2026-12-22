@@ -26,7 +26,7 @@ const LoginPage = () => {
 
     console.log(res, error);
 
-    if (errors) {
+    if (error) {
       alert(errors.message);
     }
 
